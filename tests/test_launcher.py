@@ -127,7 +127,7 @@ class LauncherTests(unittest.TestCase):
         return os.read(fd, 4096).decode()
 
     def test_host_routing_and_explicit_overrides(self):
-        for host, provider, default in (("codex", "claude", "claude-opus-5-5"),
+        for host, provider, default in (("codex", "claude", "claude-opus-5-6"),
                                         ("claude", "codex", "gpt-6-astra"),
                                         ("cursor", "codex", "gpt-6-astra")):
             for override in (False, True):

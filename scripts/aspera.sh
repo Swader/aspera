@@ -49,7 +49,7 @@ if [[ -z "$from" ]]; then
   from=cursor
 fi
 case "$from" in
-  codex) provider=claude; model="${ASPERA_MODEL:-claude-opus-5-5}" ;;
+  codex) provider=claude; model="${ASPERA_MODEL:-claude-opus-5-6}" ;;
   claude|cursor) provider=codex; model="${ASPERA_MODEL:-gpt-6-astra}" ;;
   *) fail 2 "--from must be codex, claude or cursor" ;;
 esac

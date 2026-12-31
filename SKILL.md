@@ -1,6 +1,6 @@
 ---
 name: aspera
-description: Have top models challenge and improve a code change, plan, opinion or review. In Testy McTestface, use an opposite-family child chat (Astra/Sol or Gemini to Opus 5.5; Opus to Astra). Outside Testy, Codex consults Claude Opus 5.5; Claude and Cursor consult GPT-6 Astra. The manager verifies each finding, incorporates valid feedback within the authorized scope, and discusses contested points. Use when the user invokes /aspera or $aspera, or explicitly asks for this cross-model review.
+description: Have top models challenge and improve a code change, plan, opinion or review. In Testy McTestface, use an opposite-family child chat (Astra/Sol or Gemini to Opus 5.6; Opus to Astra). Outside Testy, Codex consults Claude Opus 5.6; Claude and Cursor consult GPT-6 Astra. The manager verifies each finding, incorporates valid feedback within the authorized scope, and discusses contested points. Use when the user invokes /aspera or $aspera, or explicitly asks for this cross-model review.
 disable-model-invocation: true
 ---
 
@@ -24,10 +24,10 @@ Detect Testy McTestface first from the supplied environment and available `testy
 
 | Invoking harness | Peer | Route |
 | --- | --- | --- |
-| Testy · Astra or Sol (Codex/OpenAI family) | Claude Opus 5.5 (`claude-opus-5-5`) | Testy child chat |
-| Testy · Gemini (API key or Antigravity) | Claude Opus 5.5 (`claude-opus-5-5`) | Testy child chat |
+| Testy · Astra or Sol (Codex/OpenAI family) | Claude Opus 5.6 (`claude-opus-5-6`) | Testy child chat |
+| Testy · Gemini (API key or Antigravity) | Claude Opus 5.6 (`claude-opus-5-6`) | Testy child chat |
 | Testy · Opus (Claude family) | GPT-6 Astra (`gpt-6-astra`) | Testy child chat |
-| Codex, including Desktop | Claude Opus 5.5 (`claude-opus-5-5`) | Claude CLI |
+| Codex, including Desktop | Claude Opus 5.6 (`claude-opus-5-6`) | Claude CLI |
 | Claude Code | GPT-6 Astra (`gpt-6-astra`) | Codex CLI |
 | Cursor | GPT-6 Astra (`gpt-6-astra`) | Codex CLI |
 

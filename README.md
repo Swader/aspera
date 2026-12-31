@@ -4,9 +4,9 @@ Aspera makes top models work together. Your agent sends code, a plan, an opinion
 
 | Manager's harness | Review peer |
 | --- | --- |
-| Testy McTestface · Astra or Sol | Claude Opus 5.5 through a native Testy child chat |
+| Testy McTestface · Astra, Sol or Gemini | Claude Opus 5.6 through a native Testy child chat |
 | Testy McTestface · Opus | GPT-6 Astra through a native Testy child chat |
-| Codex | Claude Opus 5.5 (`claude-opus-5-5`) through Claude CLI |
+| Codex | Claude Opus 5.6 (`claude-opus-5-6`) through Claude CLI |
 | Claude Code or Cursor | GPT-6 Astra (`gpt-6-astra`) through Codex CLI |
 
 Both default to `xhigh`. There is no silent downgrade. The manager remains accountable; agreement is not proof. A review-only request remains read-only.
